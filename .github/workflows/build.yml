@@ -12,7 +12,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - uses: actions/checkout@v7
-            
+
             - uses: typst-community/setup-typst@v5
 
             - name: Install Fonts
@@ -21,3 +21,8 @@ jobs:
                 sudo apt-get install fonts-inter-variable
 
             - run: typst compile resume/main.typ resume.pdf
+
+            - uses: actions/upload-artifact@v7
+              with:
+                name: Resume
+                path: resume.pdf
