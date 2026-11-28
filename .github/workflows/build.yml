@@ -26,3 +26,4 @@ jobs:
               with:
                 name: Resume
                 path: resume.pdf
+                archive: false
