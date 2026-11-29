@@ -6,7 +6,7 @@ on:
         branches:
             - main
 permissions:
-    contents: read
+    contents: write
 jobs:
     build:
         runs-on: ubuntu-latest
@@ -30,3 +30,12 @@ jobs:
                 name: Resume
                 path: resume.pdf
                 archive: false
+
+            - name: Create Release
+              uses: softprops/action-gh-release@v3.0.4
+              with:
+                files: resume.pdf
+                tag_name: v0.0.${{ github.run_number }}
+                target_commitish: ${{ github.sha }}
+                generate_release_notes: true
+                fail_on_unmatched_files: true
