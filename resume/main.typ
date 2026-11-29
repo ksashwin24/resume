@@ -74,3 +74,5 @@ Bhadrachalam Public School and Junior College, Sarapaka, Telangana\
 
 == Links
 *LinkedIn:* #link("https://www.linkedin.com/in/ksashwin24/")[linkedin.com/ksashwin24]
+
+*GitHub:* #link("https://github.com/ksashwin24")[github.com/ksashwin24]
