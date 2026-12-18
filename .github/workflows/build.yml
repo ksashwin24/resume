@@ -1,0 +1,44 @@
+name: Build PDF
+
+on:
+    workflow_dispatch:
+    push:
+        branches:
+            - main
+
+permissions:
+    contents: write
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v7.0.1
+
+            - name: Typst
+              uses: typst-community/setup-typst@v5.3.3
+            
+            - name: Install Fonts
+              run: |
+                sudo apt-get update
+                sudo apt-get install fonts-inter-variable
+
+            - name: Compile PDF
+              run: typst compile resumes/customer_support.typ resume.pdf
+
+            - name: Upload Artifact
+              uses: actions/upload-artifact@v7.0.2
+              with:
+                name: Resume
+                path: resume.pdf
+                archive: false
+
+            - name: Create Release
+              uses: softprops/action-gh-release@v3.0.6
+              with:
+                files: resume.pdf
+                tag_name: V0.0.${{ github.run_number }}
+                target_commitish: ${{ github.sha }}
+                generate_release_notes: true
+                fail_on_unmatched_files: true
