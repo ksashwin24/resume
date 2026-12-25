@@ -1,4 +1,4 @@
-name: Build PDF
+name: build
 
 on:
     workflow_dispatch:
