@@ -67,11 +67,11 @@ Bhadrachalam Public School and Junior College, Sarapaka, Telangana\
 *Completed:* 2016 #h(1fr) *GPA:* 10/10
 
 == Technical skills
-- Remote support: LogMeIn Rescue
-- Ticketing and CRM: Salesforce
-- Operating systems: Windows, macOS, Android, iOS
-- Networking: Wi-Fi, VPN, DNS
-- Scripting: Python, Rust, SQL, HTML, CSS & JS
+- *Remote support:* LogMeIn Rescue
+- *CRM:* Salesforce
+- *Operating systems:* Windows, macOS, Android, iOS
+- *Networking:* Wi-Fi, VPN, DNS
+- *Scripting:* Python, Rust, SQL, HTML, CSS & JS
 
 == Languages
 - English
