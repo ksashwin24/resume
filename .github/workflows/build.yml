@@ -29,13 +29,18 @@ jobs:
                 typst compile resumes/customer_support.typ support_resume.pdf
                 typst compile resumes/tech_support.typ tech_resume.pdf
 
-            - name: Upload Artifact
+            - name: Upload Artifact Support Resume
               uses: actions/upload-artifact@v7.0.2
               with:
                 name: Resumes
-                path: | 
-                  support_resume.pdf
-                  tech_resume.pdf
+                path: support_resume.pdf
+                archive: false
+
+            - name: Upload Artifact Tech Resume
+              uses: actions/upload-artifact@v7.0.2
+              with:
+                name: Resumes
+                path: tech_resume.pdf
                 archive: false
 
             - name: Create Release
