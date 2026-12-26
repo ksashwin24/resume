@@ -25,19 +25,24 @@ jobs:
                 sudo apt-get install fonts-inter-variable
 
             - name: Compile PDF
-              run: typst compile resumes/customer_support.typ resume.pdf
+              run: typst compile resumes/customer_support.typ support_resume.pdf
+                   typst compile resumes/tech_support.typ tech_resume.pdf
 
             - name: Upload Artifact
               uses: actions/upload-artifact@v7.0.2
               with:
-                name: Resume
-                path: resume.pdf
+                name: Resumes
+                path: | 
+                  support_resume.pdf
+                  tech_resume.pdf
                 archive: false
 
             - name: Create Release
               uses: softprops/action-gh-release@v3.0.6
               with:
-                files: resume.pdf
+                files: |
+                  support_resume.pdf
+                  tech_resume.pdf
                 tag_name: V0.0.${{ github.run_number }}
                 target_commitish: ${{ github.sha }}
                 generate_release_notes: true
