@@ -50,6 +50,7 @@ Detail-oriented technical support representative with hands-on experience resolv
 - Provided technical support via live chat and phone, diagnosing software and hardware issues and guiding users through step-by-step resolutions
 - Resolved complex problems through remote troubleshooting sessions on desktop and mobile devices
 - Managed up to 4 live chats and 2 remote sessions simultaneously
+- Troubleshot installation and network connectivity issues across Windows, macOS, Android and iOS
 - Documented case logs to support accurate tracking, future reference and for further escalations
 - Identified customer needs and requirements and recommended suitable services
 
